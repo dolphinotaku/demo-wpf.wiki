@@ -26,7 +26,7 @@ could define the inside components stick to left, right, top, bottom of the Dock
 work like general concept data grid, in analogy, work like HTML table element. Could define the numbers of row and column, height of row, width of column, doing rowspan and colspan on cell(s). Can define width and height in percentage instead of hard coding amount. It will auto adjust the cell height and width depends on the cell content.
 
 **UniformGrid**
-work like grid, but all the cells are in equal size.
+UniformGrid is a responsive layout control. Work like grid, but all the cells are in equal size.
 
 # UI framework
 i use MahApps.Metro<br>
