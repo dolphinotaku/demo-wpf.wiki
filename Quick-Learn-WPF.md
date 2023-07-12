@@ -1,7 +1,11 @@
-This page records the key points, articles, sample projects that I reference and/or used.
+This page records the key points, articles, sample projects that I reference and/or used.<br>
+I spends many times on below parts, I summaries the points here for who is beginner to WPF for quick learn and easy reference.<br>
+- what those different layout components are, where and how should I use.
+- ObservableCollection, ItemControl, DataTemplate
+- DispatcherTimer
+- Animation (Storyboard, DoubleAnimation)
 
 # Layout structure
-I take many times to learn what those different and what, where should I use the layout components<br>
 [MS - Panels Overview](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/controls/panels-overview)<br>
 [Introduction to WPF panels](https://wpf-tutorial.com/panels/introduction-to-wpf-panels/)<br>
 
