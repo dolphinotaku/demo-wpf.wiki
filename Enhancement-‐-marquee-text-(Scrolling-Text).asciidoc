@@ -1,0 +1,8 @@
+# marquee text (scrolling text / slide the text)
+**fade in/out**<br>
+[MS sample](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/how-to-apply-animations-to-text)
+
+**scroll text**<br>
+scroll text from left, right, top, bottom to the opposite direction (e.g from left to right, bottom to top)<br>
+[CodeProject sample - 2009 (however, this doesn't work, just for conceptually code reference)](https://www.codeproject.com/Articles/48267/Making-a-Simple-Marquee-Text-Control-Drip-Animatio)<br>
+[stackoverflow - from right to left](https://stackoverflow.com/questions/15323163/wpf-marquee-text-animation)
