@@ -66,15 +66,6 @@ community said MS sample was a terrible sample, then I follow the below suggeste
 https://wpf-tutorial.com/misc/dispatchertimer/<br>
 https://www.c-sharpcorner.com/UploadFile/mahesh/timer-in-wpf/<br>
 
-# marquee text (scrolling text / slide the text)
-**fade in/out**<br>
-[MS sample](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/how-to-apply-animations-to-text)
-
-**scroll text**<br>
-scroll text from left, right, top, bottom to the opposite direction (e.g from left to right, bottom to top)<br>
-[CodeProject sample - 2009 (however, this doesn't work, just for conceptually code reference)](https://www.codeproject.com/Articles/48267/Making-a-Simple-Marquee-Text-Control-Drip-Animatio)<br>
-[stackoverflow - from right to left](https://stackoverflow.com/questions/15323163/wpf-marquee-text-animation)
-
 **DataTemplate**<br>
 ItemsControl, DataTemplate<br>
 work like angular ng-template, for looping data to generate repeating layout<br>
