@@ -8,6 +8,7 @@ Therefore, to minimize human efforts, the program should auto-resize to full scr
 To implement, here is a combination use of:
 * [Enhancement ‐ Accept Execute Arguments](https://github.com/dolphinotaku/demo-wpf/wiki/Enhancement-%E2%80%90-Accept-Execute-Arguments)
 * [Enhancement ‐ Start Program on Monitor 2](https://github.com/dolphinotaku/demo-wpf/wiki/Enhancement-%E2%80%90-Start-Program-on-Monitor-2)
+* [Enhancement ‐ Unity Container](https://github.com/dolphinotaku/demo-wpf/wiki/Enhancement-%E2%80%90-Unity-Container)
 
 # Resources and Code Sample
 
