@@ -6,6 +6,8 @@ SemaphoreSlim is a lightweight alternative to [Semaphore](https://learn.microsof
 
 # Reference
 
+[Semaphore Class in C#](https://dotnettutorials.net/lesson/semaphore-in-multithreading/)
+
 [C# Lock](https://www.csharptutorial.net/csharp-concurrency/csharp-lock/)
 
 [C#多线程系列(2)：多线程锁lock和Monitor](https://www.cnblogs.com/whuanle/p/12722853.html)
