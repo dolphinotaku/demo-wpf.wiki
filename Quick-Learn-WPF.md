@@ -1,9 +1,11 @@
-This page records the key points, articles, sample projects that I reference and/or used.<br>
-I spends many times on below parts, I summaries the points here for who is beginner to WPF for quick learn and easy reference.<br>
-- what those different layout components are, where and how should I use.
+This page summarizes the basic domain knowledge for how to create a WPF application. <br>
+I spent times on below sections, it records the key points, articles, sample projects and snippet/routine samples that I reference and/or in use.<br>
+For those who are beginners in WPF, put here as an easy reference.<br>
+- what those different layout components are, where/when/how should I use them
 - ObservableCollection, ItemControl, DataTemplate
 - DispatcherTimer
 - Animation (Storyboard, DoubleAnimation)
+- Responsive design
 
 # Layout structure
 [MS - Panels Overview](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/controls/panels-overview)<br>
@@ -79,3 +81,26 @@ https://www.tutorialspoint.com/wpf/wpf_custom_controls.htm#
 Storyboard, DoubleAnimation, too long didn't read, I just copy and use=[<br>
 [MS - Storyboards Overview](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/graphics-multimedia/storyboards-overview)<br>
 [Stackoverflow - Using a Storyboard animation on a programmatically-added control](https://stackoverflow.com/questions/695782/using-a-storyboard-animation-on-a-programmatically-added-control)<br>
+
+# Responsive Design
+**using % in width/height**<br>
+[Responsive layouts with XAML](https://learn.microsoft.com/en-us/windows/apps/design/layout/layouts-with-xaml)
+
+**calculate text width**<br>
+[How to calculate WPF TextBlock width for its known font size and characters?](https://stackoverflow.com/questions/9264398/how-to-calculate-wpf-textblock-width-for-its-known-font-size-and-characters)
+```csharp
+private Size MeasureString(string candidate)
+{
+    var formattedText = new FormattedText(
+        candidate,
+        CultureInfo.CurrentCulture,
+        FlowDirection.LeftToRight,
+        new Typeface(this.textBlock.FontFamily, this.textBlock.FontStyle, this.textBlock.FontWeight, this.textBlock.FontStretch),
+        this.textBlock.FontSize,
+        Brushes.Black,
+        new NumberSubstitution(),
+        VisualTreeHelper.GetDpi(this.textBlock).PixelsPerDip);
+
+    return new Size(formattedText.Width, formattedText.Height);
+}
+```
