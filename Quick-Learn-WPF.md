@@ -87,6 +87,13 @@ Storyboard, DoubleAnimation, too long didn't read, I just copy and use=[<br>
 At the very beginning, I use what the community suggests - [MahApps.Metro](https://mahapps.com/)<br>
 For explore, please download the Demo App in github latest release, but I dropped it, because the latest release was in 2021, I am afraid my limited ability without purchase support service. The good news is it has a new release on Jul 6, 2023.
 
+**WPF styles**<br>
+Work like Internal CSS
+
+[Using WPF styles](https://wpf-tutorial.com/styles/using-styles/)
+
+[A Guided Tour of WPF – Part 5 (Styles)](https://www.codeproject.com/Articles/18388/A-Guided-Tour-of-WPF-Part-5-Styles)
+
 **using % in width/height**<br>
 [Responsive layouts with XAML](https://learn.microsoft.com/en-us/windows/apps/design/layout/layouts-with-xaml)
 
