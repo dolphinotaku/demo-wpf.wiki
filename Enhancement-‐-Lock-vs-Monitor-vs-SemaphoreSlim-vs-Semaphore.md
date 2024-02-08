@@ -12,8 +12,8 @@ SemaphoreSlim is a lightweight alternative to [Semaphore](https://learn.microsof
 
 [C#多线程系列(2)：多线程锁lock和Monitor](https://www.cnblogs.com/whuanle/p/12722853.html)
 
-[[C#.NET][Thread] 執行緒的互鎖與死鎖](https://dotblogs.com.tw/yc421206/2011/01/18/20878)
+[\[C#.NET\]\[Thread\] 執行緒的互鎖與死鎖](https://dotblogs.com.tw/yc421206/2011/01/18/20878)
 
 [https://dotblogs.azurewebsites.net/supershowwei/2020/04/27/090746](https://dotblogs.azurewebsites.net/supershowwei/2020/04/27/090746)
 
-[https://dotblogs.com.tw/yc421206/2011/01/07/20624](https://dotblogs.com.tw/yc421206/2011/01/07/20624)
+[\[C#.NET\]\[Thread\] 執行緒同步資源鎖定 &ndash; lock / SyncLock](https://dotblogs.com.tw/yc421206/2011/01/07/20624)
