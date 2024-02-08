@@ -83,6 +83,10 @@ Storyboard, DoubleAnimation, too long didn't read, I just copy and use=[<br>
 [Stackoverflow - Using a Storyboard animation on a programmatically-added control](https://stackoverflow.com/questions/695782/using-a-storyboard-animation-on-a-programmatically-added-control)<br>
 
 # Responsive Design
+**UI/UX framework like Bootstrap**<br>
+At the very beginning, I use what the community suggests - [MahApps.Metro](https://mahapps.com/)<br>
+For explore, please download the Demo App in github latest release, but I dropped it, because the latest release was in 2021, I am afraid my limited ability without purchase support service. The good news is it has a new release on Jul 6, 2023.
+
 **using % in width/height**<br>
 [Responsive layouts with XAML](https://learn.microsoft.com/en-us/windows/apps/design/layout/layouts-with-xaml)
 
