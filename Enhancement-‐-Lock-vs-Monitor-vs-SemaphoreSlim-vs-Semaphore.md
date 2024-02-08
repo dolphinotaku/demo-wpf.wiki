@@ -14,6 +14,6 @@ SemaphoreSlim is a lightweight alternative to [Semaphore](https://learn.microsof
 
 [\[C#.NET\]\[Thread\] 執行緒的互鎖與死鎖](https://dotblogs.com.tw/yc421206/2011/01/18/20878)
 
-[https://dotblogs.azurewebsites.net/supershowwei/2020/04/27/090746](https://dotblogs.azurewebsites.net/supershowwei/2020/04/27/090746)
+[\[料理佳餚\] 用 SemaphoreSlim 來做 async/await 的鎖定](https://dotblogs.azurewebsites.net/supershowwei/2020/04/27/090746)
 
 [\[C#.NET\]\[Thread\] 執行緒同步資源鎖定 &ndash; lock / SyncLock](https://dotblogs.com.tw/yc421206/2011/01/07/20624)
