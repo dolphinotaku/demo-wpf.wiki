@@ -79,7 +79,7 @@ Window Mode vs Full screen don't cover taskbar, Full screen cover taskbar
     }
 ```
 
-### Reference
+## Reference
 [KeyPress event equivalent in WPF](https://stackoverflow.com/questions/13587270/keypress-event-equivalent-in-wpf)
 
 [WPF full screen on maximize](https://stackoverflow.com/questions/4939219/wpf-full-screen-on-maximize)
