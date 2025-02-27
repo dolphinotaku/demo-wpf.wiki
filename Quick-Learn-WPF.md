@@ -46,6 +46,15 @@ background color available options<br>
 # Two-way data binding (MS sample)
 **ObservableCollection**
 
+ObservableCollection is a collection that allows code outside the collection be aware of when changes to the collection (add, move, remove) occur. It is used heavily in WPF and Silverlight but its use is not limited to there. Code can add event handlers to see when the collection has changed and then react through the event handler to do some additional processing. This may be changing a UI or performing some other operation.
+
+https://stackoverflow.com/questions/4279185/what-is-the-use-of-observablecollection-in-net
+
+An [ObservableCollection](https://msdn.microsoft.com/en-us/library/ms668604(v=vs.110).aspx) works essentially like a regular collection except that it implements the interfaces:
+
+[INotifyCollectionChanged](https://msdn.microsoft.com/en-us/library/system.collections.specialized.inotifycollectionchanged.aspx),
+[INotifyPropertyChanged](https://msdn.microsoft.com/en-us/library/system.componentmodel.inotifypropertychanged.aspx)
+
 data binding between UI(.xaml) and code-behide logic(.cs)
 
 MS official sample<br>
